@@ -14,6 +14,14 @@ grid.appendChild(el);
 }
 
 
+const categorySelect = document.getElementById('categorySelect');
+const shuffleArea = document.getElementById('shuffleArea');
+const spreadArea = document.getElementById('spreadArea');
+const grid = document.getElementById('grid');
+const chosenSuitEl = document.getElementById('chosenSuit');
+const resetBtn = document.getElementById('resetBtn');
+
+
 function startShuffle(suit){
 categorySelect.classList.add('hidden');
 shuffleArea.classList.remove('hidden');
