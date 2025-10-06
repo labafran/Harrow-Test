@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harrow Adivinador</title>
+<meta name="description" content="Tirada completa de Harrow con barajado y grilla 3x3">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 text-gray-100 antialiased">
+<main class="min-h-screen flex flex-col items-center justify-center p-6">
+<h1 class="text-3xl font-bold mb-4">Harrow Adivinador</h1>
+
+
+<!-- Selección de categoría -->
+<section id="categorySelect" class="text-center">
+<h2 class="text-xl mb-2">Elegí la categoría</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+<button class="suit-btn" data-suit="Hammers">Hammers</button>
+<button class="suit-btn" data-suit="Keys">Keys</button>
+<button class="suit-btn" data-suit="Crowns">Crowns</button>
+<button class="suit-btn" data-suit="Shields">Shields</button>
+<button class="suit-btn" data-suit="Books">Books</button>
+<button class="suit-btn" data-suit="Stars">Stars</button>
+</div>
+</section>
+
+
+<!-- Barajado visual -->
+<section id="shuffleArea" class="hidden flex flex-col items-center">
+<div id="deck" class="relative w-40 h-56 my-4"></div>
+<p class="text-gray-400">Barajando el mazo...</p>
+</section>
+
+
+<!-- Tirada 3x3 -->
+<section id="spreadArea" class="hidden w-full max-w-3xl">
+<h2 class="text-xl text-center mb-4">Tirada del Suit: <span id="chosenSuit"></span></h2>
+<div id="grid" class="grid grid-cols-3 gap-4 justify-items-center"></div>
+<div class="text-center mt-6">
+<button id="resetBtn" class="btn">Nueva tirada</button>
+</div>
+</section>
+
+
+<footer class="mt-6 text-xs text-gray-500 text-center">Deploy: GitHub Pages — versión 3x3</footer>
+</main>
+
+
+<script src="app.js" type="module"></script>
+</body>
+</html>
