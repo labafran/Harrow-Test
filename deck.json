@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "The Paladin",
+    "suit": "Hammers",
+    "alignment": "LG",
+    "meaning_upright": "Representa la justicia, el honor y la lealtad inquebrantable.",
+    "meaning_reversed": "Simboliza rigidez moral o una fe ciega que nubla el juicio.",
+    "image": "img/hammers/paladin.png"
+  },
+  {
+    "id": 2,
+    "name": "The Keep",
+    "suit": "Hammers",
+    "alignment": "NG",
+    "meaning_upright": "Protección, estabilidad y refugio seguro.",
+    "meaning_reversed": "Aislamiento o miedo a salir de la zona de confort.",
+    "image": "img/hammers/keep.png"
+  },
+  {
+    "id": 3,
+    "name": "The Locksmith",
+    "suit": "Keys",
+    "alignment": "CG",
+    "meaning_upright": "Descubrir secretos, liberar el potencial oculto.",
+    "meaning_reversed": "Bloqueo mental o emocional, negación del cambio.",
+    "image": "img/keys/locksmith.png"
+  }
+]
