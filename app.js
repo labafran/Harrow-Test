@@ -57,5 +57,13 @@ startShuffle(suit);
 resetBtn.addEventListener('click', reset);
 
 
+let CARDS = [];
+fetch('cards.json')
+  .then(res => res.json())
+  .then(data => {
+    CARDS = data;
+    console.log("Cartas cargadas:", CARDS.length);
+  });
+
 // init
 reset();
